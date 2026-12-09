@@ -262,7 +262,7 @@ public class OulAdapterTest
    {
       server.stubFor(WireMock.get(WireMock.urlPathMatching("/uppgifter/[^/]+/utforare"))
             .willReturn(WireMock.aResponse().withHeader("Content-Type", "application/json")
-                  .withBody("{\"utforare\": {\"typ_id\": \"abcd\", \"varde\": \"1234\"}}")));
+                  .withBody("{\"utforare\": {\"typId\": \"abcd\", \"varde\": \"1234\"}}")));
 
       var utforare = oulAdapter.getOperativUppgiftUtforare(UUID.randomUUID());
 
