@@ -262,7 +262,7 @@ public class OulAdapterTest
    {
       server.stubFor(WireMock.get(WireMock.urlPathMatching("/uppgifter/[^/]+/utforare"))
             .willReturn(WireMock.aResponse().withHeader("Content-Type", "application/json")
-                  .withBody("{\"utforare\": {\"typ_id\": \"abcd\", \"varde\": \"1234\"}}")));
+                  .withBody("{\"utforare\": {\"typId\": \"abcd\", \"varde\": \"1234\"}}")));
 
       var utforare = oulAdapter.getOperativUppgiftUtforare(UUID.randomUUID());
 
@@ -280,6 +280,19 @@ public class OulAdapterTest
       var utforare = oulAdapter.getOperativUppgiftUtforare(UUID.randomUUID());
 
       assertTrue(utforare.isEmpty());
+   }
+
+   // En OUL som fortfarande skickar det gamla fältnamnet typ_id (före oul-management-openapi 2.0.0)
+   // ger ett OulException, inte ett NullPointerException: typId är obligatoriskt och svaret går inte
+   // att deserialisera.
+   @Test
+   void getUtforareFails_whenOulSendsOldFieldName()
+   {
+      server.stubFor(WireMock.get(WireMock.urlPathMatching("/uppgifter/[^/]+/utforare"))
+            .willReturn(WireMock.aResponse().withHeader("Content-Type", "application/json")
+                  .withBody("{\"utforare\": {\"typ_id\": \"abcd\", \"varde\": \"1234\"}}")));
+
+      assertThrows(OulException.class, () -> oulAdapter.getOperativUppgiftUtforare(UUID.randomUUID()));
    }
 
    // helpers
