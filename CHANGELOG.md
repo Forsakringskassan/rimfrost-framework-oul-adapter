@@ -2,6 +2,28 @@
 
 Changelog of rimfrost-framework-oul-adapter.
 
+## 1.2.5 (2026-12-20)
+
+### Bug Fixes
+
+-  åtgärda review-kommentarer (FKPOC-1603) ([1936a](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/1936ab177db3a1e) LisaWedin_Ductus)  
+-  bump oul-management-api till 2.0.0 och oul-management-regler-api till 0.2.0 (typId i Idtyp) (FKPOC-1603) ([e6c99](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/e6c997fcd7a5ece) LisaWedin_Ductus)  
+-  **deps**  update dependency io.quarkus:quarkus-bom to v3.40.2 ([76d9e](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/76d9ebdc40ef43a) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([65a3b](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/65a3bb429957f91) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([5f93c](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/5f93cef2bf8fd30) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([27a9f](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/27a9f2a30cafcb5) renovate[bot])  
+### Other changes
+
+**Update pom.xml**
+
+* Co-authored-by: Ulf Slunga &lt;98820233+UlfSlunga-Sinetiq@users.noreply.github.com&gt; 
+
+[ea7a2](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/ea7a271a21f0c67) LisaWedin-Ductus *2026-12-10 14:22:20*
+
+
 ## 1.2.4 (2026-11-24)
 
 ### Bug Fixes
