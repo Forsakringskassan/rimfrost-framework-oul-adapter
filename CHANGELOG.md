@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-framework-oul-adapter.
 
+## 1.3.0 (2026-12-29)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([7875a](https://github.com/Forsakringskassan/rimfrost-framework-oul-adapter/commit/7875aca0a68744d) Ulf Slunga)  
+
 ## 1.2.5 (2026-12-20)
 
 ### Bug Fixes
